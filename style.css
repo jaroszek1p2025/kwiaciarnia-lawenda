@@ -1,0 +1,275 @@
+body{
+    margin: 0;
+    padding: 0;
+
+    display: grid;
+    grid-template-rows: auto 10fr;
+
+    background-color: #FAF7F5;
+    color: #392B49;
+    font-family: "DM Sans", sans-serif;
+}
+
+.home{
+    height: 100vh;
+    width: 100vw;
+    grid-template-rows: 1fr 6fr 6fr;
+}
+
+h1{
+    font-family: "Cormorant Garamond", serif;
+    font-weight: 400;
+}
+
+h2{
+    font-family: "Cormorant Garamond", serif;
+    font-weight: 400;
+}
+
+h3{
+    font-family: "Cormorant Garamond", serif;
+    font-weight: 400;
+}
+
+a{
+    color: #392B49;
+    text-decoration: none;
+}
+
+a:hover{
+    font-size: larger;
+}
+
+header{
+    display: grid;
+    grid-template-columns: 5fr 1fr;
+    align-items: center;
+
+    height: 75px;
+    padding: 0 50px;
+
+    h1{
+        margin: 0;
+        font-size: 50px;
+    }
+
+    ul{
+        display: grid;
+        grid-auto-flow: column;
+        gap: 40px;
+
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+
+    li{
+        a{
+            font-size: 15px;
+        }
+    }
+}
+
+#welcome{
+    display: grid;
+    align-items: center;
+
+    min-height: 350px;
+    padding: 0 80px;
+
+    background-color: #E5DEF2;
+
+    h2{
+        margin: 0;
+        max-width: 500px;
+        font-size: 60px;
+        line-height: 1;
+    }
+}
+
+main{
+    padding: 20px 80px 40px;
+
+    h2{
+        margin: 0 0 20px;
+        font-size: 36px;
+    }
+}
+
+.flowerGrid{
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 60px;
+}
+
+.flowerWindow{
+    display: grid;
+    grid-template-columns: 100px 1fr;
+    gap: 20px;
+    align-items: center;
+
+    img{
+        width: 100px;
+        height: 100px;
+        border-radius: 12px;
+        object-fit: cover;
+    }
+}
+
+.flowerContent{
+    h3{
+        margin: 0 0 10px;
+        font-size: 28px;
+    }
+
+    span{
+        font-size: 14px;
+    }
+}
+
+.bigGrid{
+    .flowerWindow{
+        grid-template-columns: 1fr;
+        gap: 10px;
+
+        img{
+            width: 100%;
+            height: 100%;
+            aspect-ratio: 4 / 3;
+            border-radius: 20px;
+        }
+    }
+}
+
+#gallery{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+
+    img{
+        width: 100%;
+        aspect-ratio: 1 / 1;
+        object-fit: cover;
+        border-radius: 20px;
+    }
+}
+
+#contactGrid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+
+    h3{
+        margin: 0 0 8px;
+        font-size: 28px;
+    }
+
+    p{
+        margin: 0 0 24px;
+        line-height: 1.6;
+        font-size: 15px;
+    }
+}
+
+form{
+    display: grid;
+    gap: 6px;
+
+    input{
+        padding: 10px;
+        margin-bottom: 10px;
+
+        border: 1px solid #392B49;
+        border-radius: 10px;
+        background-color: #FFFFFF;
+
+        font-family: "DM Sans", sans-serif;
+        font-size: 15px;
+    }
+
+    textarea{
+        padding: 10px;
+        margin-bottom: 10px;
+
+        border: 1px solid #392B49;
+        border-radius: 10px;
+        background-color: #FFFFFF;
+
+        font-family: "DM Sans", sans-serif;
+        font-size: 15px;
+    }
+
+    button{
+        padding: 12px;
+
+        border: none;
+        border-radius: 10px;
+        background-color: #392B49;
+        color: #FAF7F5;
+
+        font-family: "DM Sans", sans-serif;
+        font-size: 15px;
+    }
+
+    button:hover{
+        font-size: larger;
+    }
+}
+
+label{
+    font-size: 14px;
+}
+
+@media (max-width: 800px){
+    header{
+        padding: 0 30px 0 15px;
+
+        h1{
+            font-size: 42px;
+            
+        }
+
+        ul{
+            gap: 18px;
+        }
+    }
+
+    #welcome{
+        min-height: 230px;
+        padding: 0 30px 0 20px;
+
+        h2{
+            font-size: 44px;
+        }
+    }
+
+    main{
+        padding: 20px 30px 30px 20px;
+
+        h2{
+            font-size: 32px;
+        }
+    }
+
+    .flowerGrid{
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .bigGrid{
+        grid-template-columns: 1fr 1fr;
+        gap: 20px 15px;
+
+        .flowerContent{
+            h3{
+                font-size: 22px;
+            }
+        }
+    }
+
+    #gallery{
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pl">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="author" content="Miłosz Jaroszek">
+        <link rel="stylesheet" href="style.css">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+
+        <title>Kontakt - Kwiaciarnia Lawenda</title>
+    </head>
+    <body>
+        <header>
+            <h1><a href="index.html">lawenda</a></h1>
+            <nav>
+                <ul>
+                    <li><a href="kwiaty.html">Kwiaty</a></li>
+                    <li><a href="galeria.html">Galeria</a></li>
+                    <li><a href="kontakt.html">Kontakt</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <h2>Kontakt</h2>
+                <section class="contactForm">
+                    <h3>Napisz do nas</h3>
+                    <form method="post">
+                        <label for="imie">Imię*</label>
+                        <input type="text" id="imie" name="imie" required>
+
+                        <label for="email">E-mail*</label>
+                        <input type="email" id="email" name="email" required>
+
+                        <label for="wiadomosc">Wiadomość*</label>
+                        <textarea id="wiadomosc" name="wiadomosc" rows="5" required></textarea>
+
+                        <button type="submit">Wyślij</button>
+                    </form>
+                </section>
+        </main>
+    </body>
+</html>
